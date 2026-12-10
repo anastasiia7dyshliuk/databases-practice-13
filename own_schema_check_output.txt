@@ -1,0 +1,23 @@
+         таблиця          | стовпців | у первинному ключі |         ключ          |                    висновок                     
+--------------------------+----------+--------------------+-----------------------+-------------------------------------------------
+ college.enrollments      |        5 |                  2 | student_id, course_id | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ library.book_author      |        3 |                  2 | isbn, author_id       | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ norm.enrollments         |        3 |                  2 | student_id, teacher   | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ norm.student_phones      |        2 |                  2 | student_id, phone     | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ college.course_materials |        5 |                  1 | material_id           | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ college.courses          |        6 |                  1 | course_id             | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ college.departments      |        3 |                  1 | department_id         | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ college.students         |        7 |                  1 | student_id            | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ library.author           |        3 |                  1 | author_id             | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ library.book             |        7 |                  1 | isbn                  | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ library.category         |        3 |                  1 | code                  | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ library.copy             |        5 |                  1 | inv_no                | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ library.loan             |        8 |                  1 | loan_id               | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ library.reader           |        8 |                  1 | card_no               | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ library.reservation      |        6 |                  1 | res_id                | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ norm.courses             |        4 |                  1 | course_code           | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ norm.departments         |        2 |                  1 | dept_code             | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ norm.groups              |        2 |                  1 | group_code            | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ norm.students            |        3 |                  1 | student_id            | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+ norm.teachers            |        2 |                  1 | teacher               | ключ < 3 атрибутів: MVD/JD не порушують 4НФ/5НФ
+
